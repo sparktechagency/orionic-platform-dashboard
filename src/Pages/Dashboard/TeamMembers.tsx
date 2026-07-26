@@ -43,6 +43,8 @@ const TeamMembers = () => {
     }
   };
 
+  const teamMembers = [...(memberData?.data || [])].reverse();
+
   const handleModalSubmit = async (formData: FormData) => {
     try {
       if (modalMode === "add") {
@@ -79,8 +81,8 @@ const TeamMembers = () => {
             <div className="animate-spin rounded-full h-8 w-8 border-b-2 border-black"></div>
           </div>
         ) : (
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            {memberData?.data?.map((member: any) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            {teamMembers?.map((member: any) => (
               <div
                 key={member._id}
                 className="relative w-full h-[450px] rounded-[24px] overflow-hidden group shadow-[0_8px_30px_rgb(0,0,0,0.08)]"

@@ -29,7 +29,7 @@ export default defineConfig({
     chunkSizeWarningLimit: 1000,
   },
   server: {
-    host: "10.10.7.47",
+    // host: "10.10.7.47",
     port: 3001,
     // @ts-ignore
     allowedHosts: ["dashboard.oriencoinc.com"],
